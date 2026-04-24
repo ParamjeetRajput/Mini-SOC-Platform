@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cyber Security Dashboard</title>
+<style>
+body{
+    background:#0a192f;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+.box{
+    border:2px solid white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<h1>Cyber Security Dashboard</h1>
+
+<div class="box">
+    <h2>Network Monitoring</h2>
+    <p>{{ network }}</p>
+</div>
+
+<div class="box">
+    <h2>IDS Alerts</h2>
+    <p>{{ ids }}</p>
+</div>
+
+<div class="box">
+    <h2>Web Scanner</h2>
+    <p>{{ scanner }}</p>
+</div>
+
+</body>
+</html>
